@@ -20,7 +20,7 @@ flowchart TD
     C --> E["Unexpected or forbidden changes"]
 ```
 
-[Source and documentation](https://github.com/NaraOli0304/ChangePack365) · [CI runs](https://github.com/NaraOli0304/ChangePack365/actions/workflows/test.yml)
+[Source and documentation](https://github.com/NaraOli0304/ChangePack365) · [Offline verification demo](https://github.com/NaraOli0304/ChangePack365#verify-the-demo-bundle) · [CI runs](https://github.com/NaraOli0304/ChangePack365/actions/workflows/test.yml)
 
 ## More projects
 
